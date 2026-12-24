@@ -35,7 +35,7 @@ Você controla um carrinho armado que percorre um trilho circular ao redor do cr
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/Da6-Dev/GMTK-2025.git
+   git clone https://github.com/Da6-Dev/shattered-mine.git
    ```
 2. Abra a pasta no **Unity Hub** usando a versão **`6000.6.10f1`**.
 3. Abra a cena principal em `Assets/` e pressione **Play**.
