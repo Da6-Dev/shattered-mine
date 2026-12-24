@@ -6,7 +6,14 @@
 
 [![Unity](https://img.shields.io/badge/Unity-6000.6.10f1-000000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
 [![C%23](https://img.shields.io/badge/C%23-Scripts-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
-[![itch.io](https://img.shields.io/badge/Jogar%20no-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://heartyxpunk.itch.io/shattered-mine)
+[![itch.io](https://img.shields.io/badge/Jogar%20v2D%20(Jam)-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://heartyxpunk.itch.io/shattered-mine)
+[![Shattered Mine 3D](https://img.shields.io/badge/Jogar%20Versão%203D-F59E0B?style=for-the-badge&logo=itchdotio&logoColor=white)](https://davi-psss.itch.io/shattered-mine-3d)
+
+<br>
+<a href="https://davi-psss.itch.io/shattered-mine-3d" target="_blank">
+  <img src="shattered-mine-3d.gif" alt="Shattered Mine 3D Preview" width="680" />
+</a>
+<p><sub>✨ Evolução 3D já disponível para jogar no navegador!</sub></p>
 
 </div>
 
