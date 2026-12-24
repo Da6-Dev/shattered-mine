@@ -5,9 +5,10 @@
 **Tower Defense em trilhos desenvolvido para a GMTK Game Jam 2025.**
 
 [![Unity](https://img.shields.io/badge/Unity-6000.6.10f1-000000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
-[![C%23](https://img.shields.io/badge/C%23-Scripts-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+[![C%23](https://img.shields.io/badge/C%23-Scripts-239120?style=for-the-badge&logo=dotnet&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 [![itch.io](https://img.shields.io/badge/Jogar%20v2D%20(Jam)-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://heartyxpunk.itch.io/shattered-mine)
 [![Shattered Mine 3D](https://img.shields.io/badge/Jogar%20Versão%203D-F59E0B?style=for-the-badge&logo=itchdotio&logoColor=white)](https://davi-psss.itch.io/shattered-mine-3d)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 <br>
 <a href="https://davi-psss.itch.io/shattered-mine-3d" target="_blank">
@@ -24,7 +25,7 @@
 **Shattered Mine** mistura a estratégia de um **Tower Defense clássico** com a ação direta de um jogo em **trilhos**.  
 Você controla um carrinho armado que percorre um trilho circular ao redor do cristal central — cada volta completa gera ouro extra para melhorar suas armas, desbloquear novas torres, evoluir a árvore de habilidades e sobreviver a hordas cada vez mais intensas.
 
-> ✨ **Versão original (2D):** este repositório guarda o código e os assets originais feitos na **GMTK Game Jam 2025**. O projeto hoje está evoluindo para uma versão completa em 3D (*Shattered Miner 3D*).
+> ✨ **Versão original (2D):** este repositório guarda o código e os assets originais feitos na **GMTK Game Jam 2025**. O projeto hoje está evoluindo para uma versão completa em 3D (*Shattered Mine 3D*).
 
 ---
 
@@ -51,5 +52,10 @@ Você controla um carrinho armado que percorre um trilho circular ao redor do cr
 
 ## 🔗 Links
 
-- 🕹️ **Jogue a versão da Jam:** [heartyxpunk.itch.io/shattered-mine](https://heartyxpunk.itch.io/shattered-mine)
+- 🕹️ **Versão da Jam (2D):** [heartyxpunk.itch.io/shattered-mine](https://heartyxpunk.itch.io/shattered-mine)
+- 🎮 **Evolução 3D (WebGL):** [davi-psss.itch.io/shattered-mine-3d](https://davi-psss.itch.io/shattered-mine-3d)
 - 👨‍💻 **Desenvolvido por:** [Davi Passos (`Da6-Dev`)](https://github.com/Da6-Dev) & equipe GMTK 2025
+
+## 📄 Licença
+
+Este projeto está sob a licença [MIT](LICENSE).
