@@ -10,6 +10,8 @@
 [![Shattered Mine 3D](https://img.shields.io/badge/Jogar%20Versão%203D-F59E0B?style=for-the-badge&logo=itchdotio&logoColor=white)](https://davi-psss.itch.io/shattered-mine-3d)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
+<p><a href="README.en.md">🇺🇸 Read in English</a></p>
+
 <br>
 <a href="https://davi-psss.itch.io/shattered-mine-3d" target="_blank">
   <img src="shattered-mine-3d.gif" alt="Shattered Mine 3D Preview" width="680" />
