@@ -1,2 +1,48 @@
-# GMTK-2025
-Jogo para GMTK 2025
+<div align="center">
+
+# ⛏️ Shattered Mine
+
+**Tower Defense em trilhos desenvolvido para a GMTK Game Jam 2025.**
+
+[![Unity](https://img.shields.io/badge/Unity-6000.6.10f1-000000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
+[![C%23](https://img.shields.io/badge/C%23-Scripts-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+[![itch.io](https://img.shields.io/badge/Jogar%20no-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://heartyxpunk.itch.io/shattered-mine)
+
+</div>
+
+---
+
+## 🎮 Sobre o Jogo
+
+**Shattered Mine** mistura a estratégia de um **Tower Defense clássico** com a ação direta de um jogo em **trilhos**.  
+Você controla um carrinho armado que percorre um trilho circular ao redor do cristal central — cada volta completa gera ouro extra para melhorar suas armas, desbloquear novas torres, evoluir a árvore de habilidades e sobreviver a hordas cada vez mais intensas.
+
+> ✨ **Versão original (2D):** este repositório guarda o código e os assets originais feitos na **GMTK Game Jam 2025**. O projeto hoje está evoluindo para uma versão completa em 3D (*Shattered Miner 3D*).
+
+---
+
+## 🧩 Principais Sistemas Implementados
+
+- 🛤️ **Carrinho móvel em trilhos circulares** com inversão de rota e recompensa por volta completa
+- 🗼 **Posicionamento e upgrade de torres** ao redor do cristal central
+- 🌳 **Árvore de habilidades (Skill Tree)** e sistema de economia por rounds
+- 👾 **Hordas progressivas de inimigos** com escalada de pressão
+- 🔊 **Áudio, menu principal e controle de volume**
+
+---
+
+## 🛠️ Como Abrir o Projeto
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/Da6-Dev/GMTK-2025.git
+   ```
+2. Abra a pasta no **Unity Hub** usando a versão **`6000.6.10f1`**.
+3. Abra a cena principal em `Assets/` e pressione **Play**.
+
+---
+
+## 🔗 Links
+
+- 🕹️ **Jogue a versão da Jam:** [heartyxpunk.itch.io/shattered-mine](https://heartyxpunk.itch.io/shattered-mine)
+- 👨‍💻 **Desenvolvido por:** [Davi Passos (`Da6-Dev`)](https://github.com/Da6-Dev) & equipe GMTK 2025
